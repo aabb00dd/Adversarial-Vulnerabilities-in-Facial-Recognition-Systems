@@ -102,10 +102,6 @@ Both models were pretrained on ImageNet and fine-tuned for 20 epochs using cross
 | Targeted patch success | 21.98% | 0.00% |
 | Patch misclassification after adversarial training | **3.83%** | **3.28%** |
 
-<p align="center">
-  <img src="docs/images/untargeted_attack_success.png" width="720" alt="Untargeted attack results">
-</p>
-
 ### Digital Attacks
 
 | Attack | ResNet-18 | ResNet-101 |
@@ -123,10 +119,6 @@ ResNet-101 achieved higher clean accuracy but was more vulnerable to DeepFool, s
 ---
 
 ## Adversarial Patch Results
-
-<p align="center">
-  <img src="docs/images/digital_patch_performance.png" width="700" alt="Digital adversarial patch performance">
-</p>
 
 | Patch evaluation | ResNet-18 | ResNet-101 |
 |---|---:|---:|
@@ -146,26 +138,22 @@ The targeted ResNet-18 patch forced the selected target identity in **21.98%** o
     <td align="center"><strong>Targeted ResNet-101</strong></td>
   </tr>
   <tr>
-    <td><img src="docs/images/targeted_patch_resnet18.png" width="330"></td>
-    <td><img src="docs/images/targeted_patch_resnet101.png" width="330"></td>
+    <td><img src="patches/ta18.png" width="330"></td>
+    <td><img src="patches/ta101.png" width="330"></td>
   </tr>
   <tr>
     <td align="center"><strong>Untargeted ResNet-18</strong></td>
     <td align="center"><strong>Untargeted ResNet-101</strong></td>
   </tr>
   <tr>
-    <td><img src="docs/images/untargeted_patch_resnet18.png" width="330"></td>
-    <td><img src="docs/images/untargeted_patch_resnet101.png" width="330"></td>
+    <td><img src="patches/ua18.png" width="330"></td>
+    <td><img src="patches/ua101.png" width="330"></td>
   </tr>
 </table>
 
 ---
 
 ## Defense Performance
-
-<p align="center">
-  <img src="docs/images/patch_defense_effectiveness.png" width="780" alt="Patch defense performance">
-</p>
 
 | Defense | ResNet-18 misclassification | ResNet-101 misclassification |
 |---|---:|---:|

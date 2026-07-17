@@ -1,20 +1,5 @@
 # Adversarial Attacks on Facial Recognition
 
-<p align="center">
-  <strong>Evaluating digital and physical adversarial attacks against ResNet-based facial-recognition models</strong>
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Python-3.x-blue">
-  <img src="https://img.shields.io/badge/PyTorch-Deep%20Learning-orange">
-  <img src="https://img.shields.io/badge/Models-ResNet--18%20%7C%20ResNet--101-green">
-  <img src="https://img.shields.io/badge/Field-Adversarial%20ML-red">
-</p>
-
-<p align="center">
-  <img src="docs/images/physical_patch_application.png" width="420" alt="Physical adversarial patch experiment">
-</p>
-
 This project investigates the robustness of deep learning-based facial-recognition systems against **digital adversarial attacks** and **physically realizable adversarial patches**.
 
 ResNet-18 and ResNet-101 were evaluated using FGSM, PGD, DeepFool, and adversarial patch attacks. The project also compared adversarial training, feature squeezing, and a combination of both defenses.
